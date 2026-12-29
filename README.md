@@ -123,11 +123,13 @@ print(me.introduce())
 <img src="https://img.shields.io/badge/Prompt_Engineering-6C3483?style=flat"/>
 </p>
 
+
 ### 🌐 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,typescript,vite&theme=dark"/>
 </p>
+
 
 ### ⚙️ Backend Development
 
@@ -143,6 +145,7 @@ print(me.introduce())
 </p>
 
 ---
+
 
 <!-- ================================================== -->
 <!--                    PROJECTS                        -->
@@ -172,6 +175,8 @@ An AI-powered interactive portfolio featuring Nova, an intelligent recruiter ass
 - ⚡ FastAPI + Pydantic backend
 - 🌐 React frontend deployed on Vercel
 
+**Tech Stack:**
+
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -180,7 +185,11 @@ An AI-powered interactive portfolio featuring Nova, an intelligent recruiter ass
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square"/>
 </p>
 
-🔗 [GitHub](https://github.com/bhuva364/PersonaX) · [Live Demo](https://personax-eight.vercel.app/)
+<p>
+🔗 <a href="https://github.com/bhuva364/PersonaX">GitHub Repository</a>
+&nbsp;|&nbsp;
+🚀 <a href="https://personax-eight.vercel.app/">Live Demo</a>
+</p>
 
 </td>
 
@@ -188,27 +197,41 @@ An AI-powered interactive portfolio featuring Nova, an intelligent recruiter ass
 
 <h3>💼 InterviewIQ</h3>
 
-**AI Interview Preparation Platform**
 
-An AI-powered interview preparation platform designed to generate questions based on the selected job role and help candidates prepare for technical interviews.
+**AI-Powered Mock Interview Platform**
+
+An AI-powered platform to practice Technical, HR, Project-based and Mixed interviews, with resume analysis, contextual follow-up questions, intelligent answer evaluation and detailed performance reports.
+
 
 **Key Features:**
 
-- 🎯 Role-specific interview questions
-- 🧠 AI-powered question generation
-- 💬 Interactive interview preparation
-- ⚡ FastAPI backend
-- 🚀 Intelligent interview workflows
+- 📄 AI-powered resume analysis
+- 🎯 Role-specific mock interviews
+- 🧠 Dynamic hints and contextual follow-up questions
+- 📊 Answer evaluation based on accuracy, depth, and clarity
+- 📈 Detailed performance reports and improvement suggestions
+- 📑 Downloadable PDF reports
+- ⚙️ Personalized interview settings
+- 🤖 Groq AI integration using GPT-OSS-20B
+
+**Tech Stack:**
 
 <p>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Groq_AI-F55036?style=flat-square"/>
 </p>
 
-🔗 [GitHub](https://github.com/bhuva364/InterviewIQ)
-
-**🚧 Currently Under Development**
+<p>
+🔗 <a href="https://github.com/bhuva364/InterviewIQ">GitHub Repository</a>
+&nbsp;|&nbsp;
+🚀 <a href="https://interviewiq-frontend-indol.vercel.app/">Live Demo</a>
+&nbsp;|&nbsp;
+📚 <a href="https://interviewiq-backend-wheat.vercel.app/docs">API Docs</a>
+</p>
 
 </td>
 </tr>
@@ -230,6 +253,8 @@ A machine learning project using real-world 2024 Formula 1 race data to analyze 
 - ⛽ Fuel sensitivity analysis
 - 📈 Historical race strategy comparison
 
+**Tech Stack:**
+
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
@@ -237,7 +262,11 @@ A machine learning project using real-world 2024 Formula 1 race data to analyze 
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 </p>
 
-🔗 [GitHub](https://github.com/bhuva364/F1-stratpredict) · [Live Demo](https://f1-stratpredict-frontend.vercel.app/)
+<p>
+🔗 <a href="https://github.com/bhuva364/F1-stratpredict">GitHub Repository</a>
+&nbsp;|&nbsp;
+🚀 <a href="https://f1-stratpredict-frontend.vercel.app/">Live Demo</a>
+</p>
 
 </td>
 
