@@ -119,8 +119,6 @@ print(me.introduce())
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-222222?style=flat"/>
 <img src="https://img.shields.io/badge/Groq-000000?style=flat&logo=groq&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-302B63?style=flat"/>
-<img src="https://img.shields.io/badge/Agentic_AI-0891B2?style=flat"/>
 <img src="https://img.shields.io/badge/LLM_Applications-6C3483?style=flat"/>
 <img src="https://img.shields.io/badge/Prompt_Engineering-6C3483?style=flat"/>
 </p>
